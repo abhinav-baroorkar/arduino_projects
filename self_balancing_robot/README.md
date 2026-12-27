@@ -2,6 +2,8 @@
 
 A basic Arduino robot project using an MPU6050 and PID-style control to drive two motors and balance. This is an older project; the sketch preserves its original tuning.
 
+[Watch the self-balancing robot in action](https://youtube.com/shorts/hMH1nE2c_eM)
+
 ## How it works
 
 The sketch reads accelerometer Y/Z and gyro X data from the MPU6050, combines angle estimates with a complementary filter, and calculates motor power in a Timer1 interrupt. The main loop sends the same power to both motors.
